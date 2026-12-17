@@ -4,8 +4,6 @@ An interactive Power BI dashboard that analyses employee data to understand attr
 
 > Portfolio project using [describe source: e.g. a public / synthetic HR dataset]. It contains no real employee data.
 
-## Preview
-![Dashboard overview](screenshots/dashboard_overview.png)
 
 ## Business questions answered
 - What is the overall attrition rate, and which departments or job roles lose the most people?
@@ -19,10 +17,9 @@ An interactive Power BI dashboard that analyses employee data to understand attr
 - Custom layout and navigation
 
 ## Key insights
-<!-- Replace with your real findings, for example: -->
-- [Insight 1: e.g. Department X has the highest attrition at N%]
-- [Insight 2: e.g. Employees with overtime leave at N times the rate of those without]
-- [Recommendation: e.g. review pay bands and overtime in Department X]
+- [Insight 1: Administration Department has the highest attrition at 36%]
+- [Insight 2: Employees with overtime leave at 8 times the rate of those without]
+- [Recommendation: Administration department has the more head count but in finance has very less head count however attrition rate is more for Administration we can swap the Employees]
 
 ## Tools used
 Power BI Desktop, DAX, Power Query
@@ -50,4 +47,4 @@ Attrition % = DIVIDE([Attrition Count], [Headcount])
 2. Open the `.pbix` file. If asked, point the data source to the file in `data/`.
 
 ## Author
-[Your name] · [LinkedIn link]
+[Harshith P]
